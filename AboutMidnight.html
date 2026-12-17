@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1033">
+  <title>รู้จักมิดไนท์ · Smile Cat Destiny</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFDEA0',
+        'on-primary': '#3E1C15',
+        'primary-container': '#3B2B14',
+        'on-primary-container': '#FFDEA0',
+        'secondary': '#D6C4A8',
+        'on-secondary': '#261900',
+        'secondary-container': '#241A39',
+        'on-secondary-container': '#FFF2D3',
+        'tertiary': '#A2CDE3',
+        'on-tertiary': '#001F2A',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#080B27',
+        'on-background': '#FFF5D6',
+        'surface': '#0B1033',
+        'on-surface': '#FFF5D6',
+        'surface-container-lowest': '#050A2D',
+        'surface-container-low': '#101631',
+        'surface-container': '#181C3F',
+        'surface-container-high': '#211536',
+        'surface-container-highest': '#2D3256',
+        'surface-variant': '#241A39',
+        'on-surface-variant': '#E5C99E',
+        'outline': '#A88754',
+        'outline-variant': '#4D463A',
+        'accent': '#FFD273',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Noto Serif Thai"', 'sans-serif'],
+        'title': ['"Noto Serif Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'cta-press': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'cta-press': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'cta-press': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Noto+Serif+Thai:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root { color-scheme: dark; }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -32px;
+      background: url("https://lh3.googleusercontent.com/aida/ALJJyrBfA92mlHWLFl_3Kpp6m8VfLQafhcQIIW40GL-BorZtEvtWCZSyKLVkPhJ9WS_Ry7XGET-CQd5njlOhmyeBZo3CJ8PT3OzEAB1dtKoxPWsWmXprpGHv-2eHHtK2lURpxDtMzNLM2nKsb5G0RIvXNpsq46FyfQ84kIpB6q_k0wV06ayC2jL32HmuQNgWXumOnH7R-0D-ntEPuVDyKBSo1j_OK1RZMDHf-zEsGYeYBrRgmvtjvKl3Um9yLeYmt2Hi1az7CyYfYw") center / cover no-repeat;
+      filter: blur(26px) brightness(0.28);
+      z-index: -1;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <main class="min-h-[884px] w-full flex justify-center" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <section aria-labelledby="page-title" class="relative isolate w-full max-w-[480px] min-h-[884px] overflow-hidden border-x border-outline/60 bg-background shadow-2xl shadow-surface-container-lowest/90 flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+      <!-- Top Hero Video Backdrop (Midnight & Clover unobstructed in top 62%) -->
+      <div aria-hidden="true" class="pointer-events-none select-none absolute inset-x-0 top-0 aspect-[9/16] -z-10">
+        <video autoplay loop muted playsinline preload="auto" poster="https://lh3.googleusercontent.com/aida/ALJJyrBfA92mlHWLFl_3Kpp6m8VfLQafhcQIIW40GL-BorZtEvtWCZSyKLVkPhJ9WS_Ry7XGET-CQd5njlOhmyeBZo3CJ8PT3OzEAB1dtKoxPWsWmXprpGHv-2eHHtK2lURpxDtMzNLM2nKsb5G0RIvXNpsq46FyfQ84kIpB6q_k0wV06ayC2jL32HmuQNgWXumOnH7R-0D-ntEPuVDyKBSo1j_OK1RZMDHf-zEsGYeYBrRgmvtjvKl3Um9yLeYmt2Hi1az7CyYfYw" class="w-full h-full object-cover object-top" data-stitch-original-poster="ababe29fa9ce90d4===../../images/about_midnight_video_poster.png">
+          <source src="https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/%E0%B8%89%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%20smile%20cat/%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A1%E0%B8%B4%E0%B8%94%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-b from-transparent to-background"></div>
+      </div>
+
+      <!-- Top Navigation Bar -->
+      <header class="relative flex items-center justify-between gap-gutter-md px-page-margin pt-gutter-lg">
+        <a href="../home/Home.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="กลับหน้าแรก" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest/80 text-primary border border-outline/50 shadow-[0_4px_16px_rgba(5,10,45,0.8)] transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-surface-container-lowest/80 border border-outline/40 font-label text-label-sm text-primary tracking-wider shadow-[0_4px_14px_rgba(5,10,45,0.8)]">✦ Smile Cat Destiny ✦</span>
+      </header>
+
+      <!-- Responsive Spacer keeping Midnight, the clover & the open ledger 100% clear -->
+      <div aria-hidden="true" class="w-full shrink-0" style="padding-top: 94%;"></div>
+
+      <!-- Content positioned in the starry midnight-blue lower space -->
+      <div class="relative flex flex-col gap-gutter-lg px-page-margin pb-gutter-xl">
+        <div class="text-center flex flex-col gap-gutter-sm">
+          <h1 id="page-title" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-primary drop-shadow-[0_2px_12px_rgba(5,10,45,0.95)] text-balance">
+            รู้จักมิดไนท์
+          </h1>
+          <div class="rounded-xl bg-surface-container-low/90 border border-outline/50 p-gutter-lg flex flex-col gap-gutter-sm text-left shadow-[0_8px_28px_rgba(5,10,45,0.85)]">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-primary font-semibold">
+              สวัสดี เรามิดไนท์ 🐈‍⬛
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              เราไม่ได้มาบอกว่าชีวิตของคุณถูกเขียนไว้แล้ว
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              เราใช้โหราศาสตร์ไทยมาประยุกต์เป็นดาวใจ 84 แบบ เพื่อชวนดูว่าใจคุณให้ความสำคัญกับอะไร และมักตอบสนองต่อสิ่งนั้นอย่างไร
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 Interactive Accordion Cards (one open at a time, gentle starlight glow, keyboard accessible) -->
+        <div class="flex flex-col gap-gutter-sm" role="region" aria-label="แนวคิดดาวใจ 84 แบบ">
+          <div class="star-card rounded-xl bg-surface-container-high/95 border border-primary/70 shadow-[0_0_22px_rgba(255,210,115,0.16)] transition-all duration-state-change">
+            <button type="button" aria-expanded="true" aria-controls="card-body-1" class="star-card-trigger w-full flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md text-left rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">1. ใจถืออะไร</span>
+              </span>
+              <span class="star-card-chevron material-symbols-outlined text-[20px] text-primary transition-transform duration-state-change rotate-180" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="card-body-1" class="star-card-body px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-outline/30">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                สิ่งไหนสำคัญกับใจคุณ จนคุณอยากรักษามันไว้?
+              </p>
+            </div>
+          </div>
+
+          <div class="star-card rounded-xl bg-surface-container-low/95 border border-outline/50 transition-all duration-state-change">
+            <button type="button" aria-expanded="false" aria-controls="card-body-2" class="star-card-trigger w-full flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md text-left rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">flare</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">2. ถืออย่างไร</span>
+              </span>
+              <span class="star-card-chevron material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="card-body-2" hidden class="star-card-body px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-outline/30">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                เมื่อสิ่งนั้นสำคัญ คุณมักดูแล ปกป้อง หรือไขว่คว้ามันด้วยวิธีไหน?
+              </p>
+            </div>
+          </div>
+
+          <div class="star-card rounded-xl bg-surface-container-low/95 border border-outline/50 transition-all duration-state-change">
+            <button type="button" aria-expanded="false" aria-controls="card-body-3" class="star-card-trigger w-full flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md text-left rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">nightlight</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">3. เรื่องที่อาจเกิดซ้ำ</span>
+              </span>
+              <span class="star-card-chevron material-symbols-outlined text-[20px] text-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="card-body-3" hidden class="star-card-body px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-outline/30">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                วิธีคิดและการตัดสินใจที่เกิดบ่อย อาจพาเราไปพบเรื่องราวคล้ายกันได้
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Closing message from Midnight -->
+        <aside class="rounded-xl bg-surface-container-lowest/90 border border-outline/50 p-gutter-lg flex flex-col gap-gutter-sm">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            คนที่ได้ดาวใจแบบเดียวกันก็ไม่จำเป็นต้องเหมือนกัน ประสบการณ์ คนรอบตัว และการตัดสินใจของคุณเปลี่ยนเรื่องราวได้เสมอ
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-primary font-semibold text-pretty">
+            ดาวชวนให้สังเกต ส่วนคุณเป็นคนเลือกทาง
+          </p>
+        </aside>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+          <a href="../birth-ledger/BirthLedger.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-14 px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg shadow-[0_0_24px_rgba(255,210,115,0.4)] transition-transform duration-cta-press ease-cta-press hover:bg-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-[0.98]">
+            <span data-design-text-token="label-lg">เริ่มค้นหาดาวใจของฉัน ✦</span>
+          </a>
+          <a href="../home/Home.html" class="inline-flex items-center justify-center gap-gutter-xs min-h-12 px-gutter-xl py-gutter-sm rounded-full bg-surface-container-high/90 text-primary border border-outline/60 font-label text-label-md transition-colors duration-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-md">กลับหน้าแรก</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+  </main>
+  <script>
+    (function () {
+      const cards = document.querySelectorAll('.star-card');
+      cards.forEach((card) => {
+        const trigger = card.querySelector('.star-card-trigger');
+        const body = card.querySelector('.star-card-body');
+        const chevron = card.querySelector('.star-card-chevron');
+        if (!trigger || !body) return;
+
+        trigger.addEventListener('click', () => {
+          const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+          cards.forEach((c) => {
+            const t = c.querySelector('.star-card-trigger');
+            const b = c.querySelector('.star-card-body');
+            const ch = c.querySelector('.star-card-chevron');
+            if (t) t.setAttribute('aria-expanded', 'false');
+            if (b) b.setAttribute('hidden', '');
+            if (ch) ch.classList.remove('rotate-180');
+            c.classList.remove('bg-surface-container-high/95', 'border-primary/70', 'shadow-[0_0_22px_rgba(255,210,115,0.16)]');
+            c.classList.add('bg-surface-container-low/95', 'border-outline/50');
+          });
+
+          if (!isOpen) {
+            trigger.setAttribute('aria-expanded', 'true');
+            body.removeAttribute('hidden');
+            if (chevron) chevron.classList.add('rotate-180');
+            card.classList.remove('bg-surface-container-low/95', 'border-outline/50');
+            card.classList.add('bg-surface-container-high/95', 'border-primary/70', 'shadow-[0_0_22px_rgba(255,210,115,0.16)]');
+          }
+        });
+      });
+
+      const path = window.location.pathname || '';
+      const host = window.location.hostname || '';
+      if (path.includes('/screens/') || path === 'srcdoc' || host === '127.0.0.1' || host === 'localhost') return;
+      const routeMap = {
+        '../home/Home.html': 'index.html',
+        '../about-midnight/AboutMidnight.html': 'AboutMidnight.html',
+        '../what-heart-holds/WhatHeartHolds.html': 'WhatHeartHolds.html',
+        '../how-heart-holds/HowHeartHolds.html': 'HowHeartHolds.html',
+        '../compatible-stars/CompatibleStars.html': 'CompatibleStars.html',
+        '../birth-ledger/BirthLedger.html': 'BirthLedger.html',
+        '../star-archive/StarArchive.html': 'StarArchive.html',
+        '../star-detail/StarDetail.html': 'StarDetail.html'
+      };
+      document.querySelectorAll('a[href]').forEach((a) => {
+        const raw = a.getAttribute('href') || '';
+        const [base, query] = raw.split('?');
+        if (routeMap[base]) {
+          a.setAttribute('href', query ? `${routeMap[base]}?${query}` : routeMap[base]);
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

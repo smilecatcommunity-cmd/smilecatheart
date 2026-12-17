@@ -1,0 +1,927 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1033">
+  <meta name="description" content="กรอกวัน เวลา และสถานที่เกิดเพื่อผูกดวงและคำนวณดาวใจ 84 แบบ">
+  <title>เปิดสมุดดาวใจ · Smile Cat Destiny</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&amp;family=Noto+Serif+Thai:wght@600;700&amp;display=swap" rel="stylesheet">
+  <style data-stitch-css-vh="3114216623896a02===
+    :root { color-scheme: dark; font-family: &#34;Noto Sans Thai&#34;, Tahoma, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 300px; min-height: 100vh; background: #080b27; color: #fff5d6; }
+    body::before { content: &#34;&#34;; position: fixed; inset: -30px; background: url(&#34;https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%88.jpeg&#34;) center / cover no-repeat; filter: blur(24px) brightness(.32); z-index: -1; }
+    main { min-height: 100vh; display: grid; place-items: center; }
+    .scene { position: relative; isolation: isolate; width: min(100%, 480px); height: max(177.68vw, 680px); max-height: 853px; overflow: hidden; box-shadow: 0 0 60px #050615b8; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; user-select: none; pointer-events: none; }
+    .art-video {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill;
+      user-select: none; pointer-events: none; z-index: 1;
+      -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 31%, transparent 34.5%, transparent 100%);
+      mask-image: linear-gradient(to bottom, #000 0%, #000 31%, transparent 34.5%, transparent 100%);
+    }
+    h1 { position: absolute; top: 35.6%; left: 9%; width: 82%; margin: 0; text-align: center; font: 700 clamp(21px, 5.1vw, 28px)/1.25 &#34;Noto Serif Thai&#34;, Georgia, serif; color: transparent; text-shadow: none; pointer-events: none; user-select: none; }
+    .intro { position: absolute; top: 39.4%; left: 11%; width: 78%; margin: 0; text-align: center; color: transparent; font-size: clamp(12px, 3vw, 15px); line-height: 1.4; text-shadow: none; pointer-events: none; user-select: none; }
+    .message { position: absolute; top: 42.6%; left: 11%; width: 78%; margin: 0; text-align: center; font-size: clamp(11px, 2.8vw, 13px); color: #ffdda5; line-height: 1.25; text-shadow: 0 2px 5px #09051d; z-index: 5; }
+    .message:not(:empty) { padding: 4px 10px; border-radius: 999px; background: rgba(17, 13, 42, 0.92); border: 1px solid #ffdda5; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55); }
+    .field { position: absolute; height: max(5.4%, 44px); display: flex; flex-direction: column; justify-content: center; padding: 2px 11px; border-radius: 20px; background: #151236; border: 1px solid rgba(168, 135, 84, 0.45); z-index: 3; }
+    .field:focus-within { background: #1a1439; outline: 2px solid #fff0b3; outline-offset: -1px; box-shadow: 0 0 19px #ffcc7788; }
+    .field label { display: block; font-size: clamp(11px, 2.8vw, 13px); line-height: 1.2; color: #e5c99e; white-space: nowrap; }
+    .field input, .field select { width: 100%; border: 0; outline: 0; padding: 0; margin: 0; background: transparent; color: #fff5de; font: 500 clamp(14px, 3.8vw, 18px)/1.2 &#34;Noto Sans Thai&#34;, Tahoma, sans-serif; min-width: 0; }
+    .field input::placeholder { color: #bdb3bb; opacity: 1; }
+    .field select { appearance: none; padding-right: 16px; cursor: pointer; }
+    .field select:invalid { color: #bdb3bb; }
+    .field select option { background: #211536; color: #fff5de; }
+    .field.day::after, .field.month::after, .field.hour::after, .field.minute::after, .field.province::after { content: &#34;⌄&#34;; position: absolute; right: 12px; bottom: 7px; font-size: 19px; pointer-events: none; color: #efd5a0; }
+    .day { left: 11.6%; top: 46.8%; width: 36.9%; }
+    .month { left: 51.4%; top: 46.8%; width: 36.9%; }
+    .year { left: 11.6%; top: 54.1%; width: 76.8%; }
+    .hour { left: 11.6%; top: 61.5%; width: 36.9%; }
+    .minute { left: 51.4%; top: 61.5%; width: 36.9%; }
+    .province { left: 11.6%; top: 68.9%; width: 76.8%; }
+    button { font: inherit; cursor: pointer; }
+    .submit { position: absolute; top: 77%; left: 18%; width: 64%; height: 8%; min-height: 54px; border: 0; border-radius: 999px; background: transparent; color: transparent; font-size: clamp(18px, 5vw, 24px); font-weight: 800; text-shadow: none; z-index: 4; }
+    .submit:hover, .submit:focus-visible { outline: 2px solid #fff5c8; outline-offset: 2px; box-shadow: 0 0 25px #ffd273; }
+    .back { position: absolute; top: 2.3%; left: 5%; width: 11%; height: 6%; display: block; border: 0; border-radius: 50%; background: transparent; color: transparent; text-decoration: none; z-index: 3; }
+    .back:focus-visible { outline: 3px solid white; }
+    .fineprint { position: absolute; bottom: 7.1%; left: 15%; width: 70%; text-align: center; margin: 0; font-size: clamp(11px, 2.8vw, 13px); color: #d9cee7; text-shadow: 0 2px 6px #090922; }
+    @media (max-width: 360px) { .scene { height: 740px; } .intro { top: 39.8%; } .message { top: 43.8%; } }
+    @media (min-width: 481px) { .scene { height: 853px; } }
+    @media (prefers-reduced-motion: no-preference) { .submit { transition: box-shadow .2s ease, transform .2s ease; } .submit:active { transform: scale(.98); } }
+    dialog#result-dialog {
+      width: min(calc(100% - 28px), 440px); max-height: 86vh; overflow: auto;
+      margin: auto; padding: 0; color: #fff5d6; background: linear-gradient(180deg, #12183d 0%, #090d27 100%);
+      border: 1.5px solid #dbad55; border-radius: 24px; box-shadow: 0 24px 80px #000d, 0 0 32px rgba(255, 210, 115, 0.22);
+    }
+    dialog#result-dialog::backdrop { background: rgba(3, 6, 22, 0.78); backdrop-filter: blur(6px); }
+    .result-sheet { position: relative; padding: 24px 20px 22px; display: flex; flex-direction: column; gap: 12px; }
+    .result-close {
+      position: absolute; right: 12px; top: 12px; width: 38px; height: 38px; border-radius: 50%;
+      border: 1px solid #a88754; background: #1d2248; color: #ffdea0; font-size: 22px; line-height: 1;
+    }
+    .result-eyebrow { margin: 0; text-align: center; color: #e5c99e; font-size: 13px; letter-spacing: 0.04em; }
+    .result-title { margin: 0; text-align: center; color: #ffdea0; font: 700 clamp(24px, 5.5vw, 30px)/1.25 &#34;Noto Serif Thai&#34;, Georgia, serif; text-shadow: 0 2px 10px rgba(255, 210, 115, 0.25); }
+    .result-meta { margin: 0; text-align: center; color: #f4e5ca; font-size: 15px; }
+    .result-cta {
+      display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 20px; border-radius: 999px;
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 55%, #d99d43 100%); color: #3e1c15;
+      font-weight: 800; font-size: 17px; text-decoration: none; border: 1px solid rgba(255, 242, 191, 0.85);
+      box-shadow: 0 0 22px rgba(255, 210, 115, 0.42);
+    }
+    .calc-details {
+      border: 1px solid rgba(168, 135, 84, 0.55); border-radius: 16px; background: rgba(11, 16, 51, 0.72);
+      padding: 10px 14px; font-size: 13px; line-height: 1.55; color: #f4e5ca;
+    }
+    .calc-details summary { cursor: pointer; font-weight: 700; color: #ffdea0; list-style: none; display: flex; align-items: center; justify-content: space-between; }
+    .calc-details summary::-webkit-details-marker { display: none; }
+    .calc-details summary::after { content: &#34;⌄&#34;; font-size: 16px; color: #efd5a0; transition: transform .2s ease; }
+    .calc-details[open] summary::after { transform: rotate(180deg); }
+    .calc-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(168, 135, 84, 0.35); display: flex; flex-direction: column; gap: 6px; }
+    .calc-body p { margin: 0; }
+    .calc-planets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 10px; margin-top: 4px; font-size: 12px; color: #e5c99e; }
+    .hidden { display: none !important; }
+    .detail-view {
+      position: relative; isolation: isolate; width: min(100%, 480px); min-height: 853px;
+      overflow: hidden; border-left: 1px solid rgba(168, 135, 84, 0.6); border-right: 1px solid rgba(168, 135, 84, 0.6);
+      box-shadow: 0 25px 50px -12px rgba(5, 10, 45, 0.9);
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 20px 16px 16px; gap: 10px; background: #080b27;
+    }
+    .detail-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; transform: scale(1.05); user-select: none; pointer-events: none; z-index: -2; }
+    .detail-nebula { position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(255, 210, 115, 0.18) 0%, rgba(11, 16, 51, 0.72) 45%, rgba(5, 10, 45, 0.94) 100%); z-index: -1; pointer-events: none; }
+    .detail-border { position: absolute; inset: 12px; border-radius: 16px; border: 1px solid rgba(168, 135, 84, 0.25); z-index: -1; pointer-events: none; }
+    .detail-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 4px; }
+    .detail-icon-btn {
+      display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px;
+      background: linear-gradient(180deg, rgba(43, 34, 72, 0.95) 0%, rgba(20, 16, 43, 0.95) 100%);
+      color: #ffdea0; border: 1px solid rgba(255, 222, 160, 0.7); font-size: 20px; line-height: 1;
+      box-shadow: 0 0 16px rgba(255, 210, 115, 0.28), inset 0 1px 0 rgba(255, 242, 191, 0.25);
+    }
+    .detail-title-wrap { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; }
+    .detail-eyebrow { font-size: 12px; color: rgba(255, 222, 160, 0.9); letter-spacing: 0.04em; text-shadow: 0 1px 6px rgba(5, 10, 45, 0.95); }
+    .detail-heading { margin: 0; font: 700 24px/1.2 &#34;Noto Serif Thai&#34;, Georgia, serif; color: #ffdea0; text-shadow: 0 2px 12px rgba(255, 210, 115, 0.28); font-variant-numeric: tabular-nums; }
+    .detail-calc-sub { margin: 0; font-size: 12px; color: #e5c99e; }
+    .detail-badge {
+      display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 10px; border-radius: 999px;
+      background: linear-gradient(180deg, #3b2b14 0%, #241a0c 100%); border: 2px solid rgba(255, 222, 160, 0.8);
+      color: #ffdea0; font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums;
+      box-shadow: 0 0 18px rgba(255, 210, 115, 0.3);
+    }
+    .detail-divider { display: flex; align-items: center; gap: 8px; padding: 0 12px; opacity: 0.8; }
+    .detail-divider-line-l { height: 1px; flex: 1; background: linear-gradient(to right, transparent, rgba(168, 135, 84, 0.7), #a88754); }
+    .detail-divider-line-r { height: 1px; flex: 1; background: linear-gradient(to left, transparent, rgba(168, 135, 84, 0.7), #a88754); }
+    .detail-tabs-wrap { display: flex; flex-direction: column; gap: 6px; }
+    .detail-tabs-hint { margin: 0; text-align: center; font-size: 12px; font-weight: 600; color: rgba(255, 222, 160, 0.95); letter-spacing: 0.02em; text-shadow: 0 1px 6px rgba(5, 10, 45, 0.95); }
+    .detail-tabs {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 8px; border-radius: 16px;
+      background: rgba(10, 13, 38, 0.9); border: 1px solid rgba(168, 135, 84, 0.8);
+      box-shadow: 0 0 24px rgba(5, 10, 45, 0.9), inset 0 1px 0 rgba(255, 222, 160, 0.12);
+    }
+    .detail-tab {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 44px; padding: 8px 10px; border-radius: 12px; font-size: 13px; font-weight: 600; white-space: nowrap;
+      border: 1px solid rgba(255, 222, 160, 0.55);
+      background: linear-gradient(180deg, rgba(43, 34, 72, 0.95) 0%, rgba(23, 18, 51, 0.95) 100%);
+      color: #fff5d6;
+      box-shadow: 0 0 14px rgba(255, 210, 115, 0.16), inset 0 1px 0 rgba(255, 242, 191, 0.16);
+      cursor: pointer; transition: all 150ms ease-out;
+    }
+    .detail-tab:hover { border-color: #ffdea0; box-shadow: 0 0 18px rgba(255, 210, 115, 0.35); }
+    .detail-tab.is-active {
+      font-weight: 700; color: #3e1c15; border-color: #fff2bf;
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 50%, #d99d43 100%);
+      box-shadow: 0 0 18px rgba(255, 210, 115, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    }
+    .detail-panel { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px 0; }
+    .detail-frame-outer {
+      width: 100%; padding: 8px; border-radius: 16px; background: rgba(5, 10, 45, 0.85);
+      border: 1px solid rgba(168, 135, 84, 0.8); box-shadow: 0 0 40px rgba(255, 210, 115, 0.18), 0 20px 50px rgba(5, 10, 45, 0.95);
+    }
+    .detail-frame-inner { width: 100%; aspect-ratio: 4 / 5; border-radius: 12px; overflow: hidden; border: 1px solid rgba(168, 135, 84, 0.6); background: #050a2d; display: flex; align-items: center; justify-content: center; }
+    .detail-frame-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .detail-missing { padding: 20px; text-align: center; font-size: 13px; color: #d6c4a8; }
+    .detail-compat-wrap { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0 0 24px; }
+    .detail-compat-cta {
+      width: 100%; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; padding: 12px 24px; border-radius: 999px;
+      background: #FFDEA0; color: #3E1C15; border: 1px solid #FFDEA0;
+      font: 700 18px/24px &#34;Noto Sans Thai&#34;, Tahoma, sans-serif; text-decoration: none;
+      box-shadow: 0 0 24px rgba(255, 210, 115, 0.42);
+      transition: background-color 150ms ease-out, transform 200ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .detail-compat-cta:hover { background: #FFD273; }
+    .detail-compat-cta:active { transform: scale(0.98); }
+    .detail-compat-cta:focus-visible { outline: 2px solid #FFDEA0; outline-offset: 2px; }
+    .detail-compat-note { margin: 0; font-size: 12px; line-height: 16px; font-weight: 500; color: #E5C99E; text-align: center; }
+  ">
+    :root { color-scheme: dark; font-family: "Noto Sans Thai", Tahoma, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 300px; min-height: 884px; background: #080b27; color: #fff5d6; }
+    body::before { content: ""; position: fixed; inset: -30px; background: url("https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%88.jpeg") center / cover no-repeat; filter: blur(24px) brightness(.32); z-index: -1; }
+    main { min-height: 884px; display: grid; place-items: center; }
+    .scene { position: relative; isolation: isolate; width: min(100%, 480px); height: max(177.68vw, 680px); max-height: 853px; overflow: hidden; box-shadow: 0 0 60px #050615b8; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; user-select: none; pointer-events: none; }
+    .art-video {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill;
+      user-select: none; pointer-events: none; z-index: 1;
+      -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 31%, transparent 34.5%, transparent 100%);
+      mask-image: linear-gradient(to bottom, #000 0%, #000 31%, transparent 34.5%, transparent 100%);
+    }
+    h1 { position: absolute; top: 35.6%; left: 9%; width: 82%; margin: 0; text-align: center; font: 700 clamp(21px, 5.1vw, 28px)/1.25 "Noto Serif Thai", Georgia, serif; color: transparent; text-shadow: none; pointer-events: none; user-select: none; }
+    .intro { position: absolute; top: 39.4%; left: 11%; width: 78%; margin: 0; text-align: center; color: transparent; font-size: clamp(12px, 3vw, 15px); line-height: 1.4; text-shadow: none; pointer-events: none; user-select: none; }
+    .message { position: absolute; top: 42.6%; left: 11%; width: 78%; margin: 0; text-align: center; font-size: clamp(11px, 2.8vw, 13px); color: #ffdda5; line-height: 1.25; text-shadow: 0 2px 5px #09051d; z-index: 5; }
+    .message:not(:empty) { padding: 4px 10px; border-radius: 999px; background: rgba(17, 13, 42, 0.92); border: 1px solid #ffdda5; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55); }
+    .field { position: absolute; height: max(5.4%, 44px); display: flex; flex-direction: column; justify-content: center; padding: 2px 11px; border-radius: 20px; background: #151236; border: 1px solid rgba(168, 135, 84, 0.45); z-index: 3; }
+    .field:focus-within { background: #1a1439; outline: 2px solid #fff0b3; outline-offset: -1px; box-shadow: 0 0 19px #ffcc7788; }
+    .field label { display: block; font-size: clamp(11px, 2.8vw, 13px); line-height: 1.2; color: #e5c99e; white-space: nowrap; }
+    .field input, .field select { width: 100%; border: 0; outline: 0; padding: 0; margin: 0; background: transparent; color: #fff5de; font: 500 clamp(14px, 3.8vw, 18px)/1.2 "Noto Sans Thai", Tahoma, sans-serif; min-width: 0; }
+    .field input::placeholder { color: #bdb3bb; opacity: 1; }
+    .field select { appearance: none; padding-right: 16px; cursor: pointer; }
+    .field select:invalid { color: #bdb3bb; }
+    .field select option { background: #211536; color: #fff5de; }
+    .field.day::after, .field.month::after, .field.hour::after, .field.minute::after, .field.province::after { content: "⌄"; position: absolute; right: 12px; bottom: 7px; font-size: 19px; pointer-events: none; color: #efd5a0; }
+    .day { left: 11.6%; top: 46.8%; width: 36.9%; }
+    .month { left: 51.4%; top: 46.8%; width: 36.9%; }
+    .year { left: 11.6%; top: 54.1%; width: 76.8%; }
+    .hour { left: 11.6%; top: 61.5%; width: 36.9%; }
+    .minute { left: 51.4%; top: 61.5%; width: 36.9%; }
+    .province { left: 11.6%; top: 68.9%; width: 76.8%; }
+    button { font: inherit; cursor: pointer; }
+    .submit { position: absolute; top: 77%; left: 18%; width: 64%; height: 8%; min-height: 54px; border: 0; border-radius: 999px; background: transparent; color: transparent; font-size: clamp(18px, 5vw, 24px); font-weight: 800; text-shadow: none; z-index: 4; }
+    .submit:hover, .submit:focus-visible { outline: 2px solid #fff5c8; outline-offset: 2px; box-shadow: 0 0 25px #ffd273; }
+    .back { position: absolute; top: 2.3%; left: 5%; width: 11%; height: 6%; display: block; border: 0; border-radius: 50%; background: transparent; color: transparent; text-decoration: none; z-index: 3; }
+    .back:focus-visible { outline: 3px solid white; }
+    .fineprint { position: absolute; bottom: 7.1%; left: 15%; width: 70%; text-align: center; margin: 0; font-size: clamp(11px, 2.8vw, 13px); color: #d9cee7; text-shadow: 0 2px 6px #090922; }
+    @media (max-width: 360px) { .scene { height: 740px; } .intro { top: 39.8%; } .message { top: 43.8%; } }
+    @media (min-width: 481px) { .scene { height: 853px; } }
+    @media (prefers-reduced-motion: no-preference) { .submit { transition: box-shadow .2s ease, transform .2s ease; } .submit:active { transform: scale(.98); } }
+    dialog#result-dialog {
+      width: min(calc(100% - 28px), 440px); max-height: 760px; overflow: auto;
+      margin: auto; padding: 0; color: #fff5d6; background: linear-gradient(180deg, #12183d 0%, #090d27 100%);
+      border: 1.5px solid #dbad55; border-radius: 24px; box-shadow: 0 24px 80px #000d, 0 0 32px rgba(255, 210, 115, 0.22);
+    }
+    dialog#result-dialog::backdrop { background: rgba(3, 6, 22, 0.78); backdrop-filter: blur(6px); }
+    .result-sheet { position: relative; padding: 24px 20px 22px; display: flex; flex-direction: column; gap: 12px; }
+    .result-close {
+      position: absolute; right: 12px; top: 12px; width: 38px; height: 38px; border-radius: 50%;
+      border: 1px solid #a88754; background: #1d2248; color: #ffdea0; font-size: 22px; line-height: 1;
+    }
+    .result-eyebrow { margin: 0; text-align: center; color: #e5c99e; font-size: 13px; letter-spacing: 0.04em; }
+    .result-title { margin: 0; text-align: center; color: #ffdea0; font: 700 clamp(24px, 5.5vw, 30px)/1.25 "Noto Serif Thai", Georgia, serif; text-shadow: 0 2px 10px rgba(255, 210, 115, 0.25); }
+    .result-meta { margin: 0; text-align: center; color: #f4e5ca; font-size: 15px; }
+    .result-cta {
+      display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 20px; border-radius: 999px;
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 55%, #d99d43 100%); color: #3e1c15;
+      font-weight: 800; font-size: 17px; text-decoration: none; border: 1px solid rgba(255, 242, 191, 0.85);
+      box-shadow: 0 0 22px rgba(255, 210, 115, 0.42);
+    }
+    .calc-details {
+      border: 1px solid rgba(168, 135, 84, 0.55); border-radius: 16px; background: rgba(11, 16, 51, 0.72);
+      padding: 10px 14px; font-size: 13px; line-height: 1.55; color: #f4e5ca;
+    }
+    .calc-details summary { cursor: pointer; font-weight: 700; color: #ffdea0; list-style: none; display: flex; align-items: center; justify-content: space-between; }
+    .calc-details summary::-webkit-details-marker { display: none; }
+    .calc-details summary::after { content: "⌄"; font-size: 16px; color: #efd5a0; transition: transform .2s ease; }
+    .calc-details[open] summary::after { transform: rotate(180deg); }
+    .calc-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(168, 135, 84, 0.35); display: flex; flex-direction: column; gap: 6px; }
+    .calc-body p { margin: 0; }
+    .calc-planets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 10px; margin-top: 4px; font-size: 12px; color: #e5c99e; }
+    .hidden { display: none !important; }
+    .detail-view {
+      position: relative; isolation: isolate; width: min(100%, 480px); min-height: 853px;
+      overflow: hidden; border-left: 1px solid rgba(168, 135, 84, 0.6); border-right: 1px solid rgba(168, 135, 84, 0.6);
+      box-shadow: 0 25px 50px -12px rgba(5, 10, 45, 0.9);
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 20px 16px 16px; gap: 10px; background: #080b27;
+    }
+    .detail-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; transform: scale(1.05); user-select: none; pointer-events: none; z-index: -2; }
+    .detail-nebula { position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(255, 210, 115, 0.18) 0%, rgba(11, 16, 51, 0.72) 45%, rgba(5, 10, 45, 0.94) 100%); z-index: -1; pointer-events: none; }
+    .detail-border { position: absolute; inset: 12px; border-radius: 16px; border: 1px solid rgba(168, 135, 84, 0.25); z-index: -1; pointer-events: none; }
+    .detail-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 4px; }
+    .detail-icon-btn {
+      display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px;
+      background: linear-gradient(180deg, rgba(43, 34, 72, 0.95) 0%, rgba(20, 16, 43, 0.95) 100%);
+      color: #ffdea0; border: 1px solid rgba(255, 222, 160, 0.7); font-size: 20px; line-height: 1;
+      box-shadow: 0 0 16px rgba(255, 210, 115, 0.28), inset 0 1px 0 rgba(255, 242, 191, 0.25);
+    }
+    .detail-title-wrap { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; }
+    .detail-eyebrow { font-size: 12px; color: rgba(255, 222, 160, 0.9); letter-spacing: 0.04em; text-shadow: 0 1px 6px rgba(5, 10, 45, 0.95); }
+    .detail-heading { margin: 0; font: 700 24px/1.2 "Noto Serif Thai", Georgia, serif; color: #ffdea0; text-shadow: 0 2px 12px rgba(255, 210, 115, 0.28); font-variant-numeric: tabular-nums; }
+    .detail-calc-sub { margin: 0; font-size: 12px; color: #e5c99e; }
+    .detail-badge {
+      display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 10px; border-radius: 999px;
+      background: linear-gradient(180deg, #3b2b14 0%, #241a0c 100%); border: 2px solid rgba(255, 222, 160, 0.8);
+      color: #ffdea0; font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums;
+      box-shadow: 0 0 18px rgba(255, 210, 115, 0.3);
+    }
+    .detail-divider { display: flex; align-items: center; gap: 8px; padding: 0 12px; opacity: 0.8; }
+    .detail-divider-line-l { height: 1px; flex: 1; background: linear-gradient(to right, transparent, rgba(168, 135, 84, 0.7), #a88754); }
+    .detail-divider-line-r { height: 1px; flex: 1; background: linear-gradient(to left, transparent, rgba(168, 135, 84, 0.7), #a88754); }
+    .detail-tabs-wrap { display: flex; flex-direction: column; gap: 6px; }
+    .detail-tabs-hint { margin: 0; text-align: center; font-size: 12px; font-weight: 600; color: rgba(255, 222, 160, 0.95); letter-spacing: 0.02em; text-shadow: 0 1px 6px rgba(5, 10, 45, 0.95); }
+    .detail-tabs {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 8px; border-radius: 16px;
+      background: rgba(10, 13, 38, 0.9); border: 1px solid rgba(168, 135, 84, 0.8);
+      box-shadow: 0 0 24px rgba(5, 10, 45, 0.9), inset 0 1px 0 rgba(255, 222, 160, 0.12);
+    }
+    .detail-tab {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 44px; padding: 8px 10px; border-radius: 12px; font-size: 13px; font-weight: 600; white-space: nowrap;
+      border: 1px solid rgba(255, 222, 160, 0.55);
+      background: linear-gradient(180deg, rgba(43, 34, 72, 0.95) 0%, rgba(23, 18, 51, 0.95) 100%);
+      color: #fff5d6;
+      box-shadow: 0 0 14px rgba(255, 210, 115, 0.16), inset 0 1px 0 rgba(255, 242, 191, 0.16);
+      cursor: pointer; transition: all 150ms ease-out;
+    }
+    .detail-tab:hover { border-color: #ffdea0; box-shadow: 0 0 18px rgba(255, 210, 115, 0.35); }
+    .detail-tab.is-active {
+      font-weight: 700; color: #3e1c15; border-color: #fff2bf;
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 50%, #d99d43 100%);
+      box-shadow: 0 0 18px rgba(255, 210, 115, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    }
+    .detail-panel { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px 0; }
+    .detail-frame-outer {
+      width: 100%; padding: 8px; border-radius: 16px; background: rgba(5, 10, 45, 0.85);
+      border: 1px solid rgba(168, 135, 84, 0.8); box-shadow: 0 0 40px rgba(255, 210, 115, 0.18), 0 20px 50px rgba(5, 10, 45, 0.95);
+    }
+    .detail-frame-inner { width: 100%; aspect-ratio: 4 / 5; border-radius: 12px; overflow: hidden; border: 1px solid rgba(168, 135, 84, 0.6); background: #050a2d; display: flex; align-items: center; justify-content: center; }
+    .detail-frame-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .detail-missing { padding: 20px; text-align: center; font-size: 13px; color: #d6c4a8; }
+    .detail-compat-wrap { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0 0 24px; }
+    .detail-compat-cta {
+      width: 100%; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; padding: 12px 24px; border-radius: 999px;
+      background: #FFDEA0; color: #3E1C15; border: 1px solid #FFDEA0;
+      font: 700 18px/24px "Noto Sans Thai", Tahoma, sans-serif; text-decoration: none;
+      box-shadow: 0 0 24px rgba(255, 210, 115, 0.42);
+      transition: background-color 150ms ease-out, transform 200ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .detail-compat-cta:hover { background: #FFD273; }
+    .detail-compat-cta:active { transform: scale(0.98); }
+    .detail-compat-cta:focus-visible { outline: 2px solid #FFDEA0; outline-offset: 2px; }
+    .detail-compat-note { margin: 0; font-size: 12px; line-height: 16px; font-weight: 500; color: #E5C99E; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <section id="birth-ledger-view" class="scene" aria-labelledby="title">
+      <img class="art" src="https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%88.jpeg" alt="มิดไนท์ แมวดำสวมผ้าคลุมดาว ยืนข้างสมุดดวงดาวในห้องหอดูดาวแฟนตาซี">
+      <video class="art-video" autoplay loop muted playsinline preload="auto" poster="https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%88.jpeg" aria-hidden="true">
+        <source src="https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/%E0%B8%89%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%20smile%20cat/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%84%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%93%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%88.mp4" type="video/mp4">
+      </video>
+      <a class="back" href="../home/Home.html" aria-label="กลับหน้าแรก">กลับหน้าแรก</a>
+      <h1 id="title">เปิดสมุดดาวใจของคุณ</h1>
+      <p class="intro">บอกวัน เวลา และสถานที่เกิดให้มิดไนท์รู้จักคุณ ✦</p>
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+      <form id="birth-form" novalidate>
+        <div class="field day"><label for="day">วันที่</label><select id="day" name="day" required><option value selected disabled>เลือกวัน</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option><option value="26">26</option><option value="27">27</option><option value="28">28</option><option value="29">29</option><option value="30">30</option><option value="31">31</option></select></div>
+        <div class="field month"><label for="month">เดือน</label><select id="month" name="month" required><option value selected disabled>เลือกเดือน</option><option value="1">มกราคม</option><option value="2">กุมภาพันธ์</option><option value="3">มีนาคม</option><option value="4">เมษายน</option><option value="5">พฤษภาคม</option><option value="6">มิถุนายน</option><option value="7">กรกฎาคม</option><option value="8">สิงหาคม</option><option value="9">กันยายน</option><option value="10">ตุลาคม</option><option value="11">พฤศจิกายน</option><option value="12">ธันวาคม</option></select></div>
+        <div class="field year"><label for="year">ปีเกิด พ.ศ.</label><input id="year" name="year" type="text" inputmode="numeric" placeholder="เช่น 2537" required></div>
+        <div class="field hour"><label for="hour">เวลาเกิด (ชั่วโมง)</label><select id="hour" name="hour" required><option value selected disabled>เลือกชั่วโมง</option><option value="00">00 น.</option><option value="01">01 น.</option><option value="02">02 น.</option><option value="03">03 น.</option><option value="04">04 น.</option><option value="05">05 น.</option><option value="06">06 น.</option><option value="07">07 น.</option><option value="08">08 น.</option><option value="09">09 น.</option><option value="10">10 น.</option><option value="11">11 น.</option><option value="12">12 น.</option><option value="13">13 น.</option><option value="14">14 น.</option><option value="15">15 น.</option><option value="16">16 น.</option><option value="17">17 น.</option><option value="18">18 น.</option><option value="19">19 น.</option><option value="20">20 น.</option><option value="21">21 น.</option><option value="22">22 น.</option><option value="23">23 น.</option></select></div>
+        <div class="field minute"><label for="minute">นาที</label><select id="minute" name="minute" required><option value selected disabled>เลือกนาที</option><option value="00">00 นาที</option><option value="01">01 นาที</option><option value="02">02 นาที</option><option value="03">03 นาที</option><option value="04">04 นาที</option><option value="05">05 นาที</option><option value="06">06 นาที</option><option value="07">07 นาที</option><option value="08">08 นาที</option><option value="09">09 นาที</option><option value="10">10 นาที</option><option value="11">11 นาที</option><option value="12">12 นาที</option><option value="13">13 นาที</option><option value="14">14 นาที</option><option value="15">15 นาที</option><option value="16">16 นาที</option><option value="17">17 นาที</option><option value="18">18 นาที</option><option value="19">19 นาที</option><option value="20">20 นาที</option><option value="21">21 นาที</option><option value="22">22 นาที</option><option value="23">23 นาที</option><option value="24">24 นาที</option><option value="25">25 นาที</option><option value="26">26 นาที</option><option value="27">27 นาที</option><option value="28">28 นาที</option><option value="29">29 นาที</option><option value="30">30 นาที</option><option value="31">31 นาที</option><option value="32">32 นาที</option><option value="33">33 นาที</option><option value="34">34 นาที</option><option value="35">35 นาที</option><option value="36">36 นาที</option><option value="37">37 นาที</option><option value="38">38 นาที</option><option value="39">39 นาที</option><option value="40">40 นาที</option><option value="41">41 นาที</option><option value="42">42 นาที</option><option value="43">43 นาที</option><option value="44">44 นาที</option><option value="45">45 นาที</option><option value="46">46 นาที</option><option value="47">47 นาที</option><option value="48">48 นาที</option><option value="49">49 นาที</option><option value="50">50 นาที</option><option value="51">51 นาที</option><option value="52">52 นาที</option><option value="53">53 นาที</option><option value="54">54 นาที</option><option value="55">55 นาที</option><option value="56">56 นาที</option><option value="57">57 นาที</option><option value="58">58 นาที</option><option value="59">59 นาที</option></select></div>
+        <div class="field province"><label for="province">จังหวัดที่เกิด</label><select id="province" name="province" required><option value selected disabled>เลือกจังหวัด</option><option value="กรุงเทพมหานคร">กรุงเทพมหานคร</option><option value="กระบี่">กระบี่</option><option value="กาญจนบุรี">กาญจนบุรี</option><option value="กาฬสินธุ์">กาฬสินธุ์</option><option value="กำแพงเพชร">กำแพงเพชร</option><option value="ขอนแก่น">ขอนแก่น</option><option value="จันทบุรี">จันทบุรี</option><option value="ฉะเชิงเทรา">ฉะเชิงเทรา</option><option value="ชลบุรี">ชลบุรี</option><option value="ชัยนาท">ชัยนาท</option><option value="ชัยภูมิ">ชัยภูมิ</option><option value="ชุมพร">ชุมพร</option><option value="เชียงราย">เชียงราย</option><option value="เชียงใหม่">เชียงใหม่</option><option value="ตรัง">ตรัง</option><option value="ตราด">ตราด</option><option value="ตาก">ตาก</option><option value="นครนายก">นครนายก</option><option value="นครปฐม">นครปฐม</option><option value="นครพนม">นครพนม</option><option value="นครราชสีมา">นครราชสีมา</option><option value="นครศรีธรรมราช">นครศรีธรรมราช</option><option value="นครสวรรค์">นครสวรรค์</option><option value="นนทบุรี">นนทบุรี</option><option value="นราธิวาส">นราธิวาส</option><option value="น่าน">น่าน</option><option value="บึงกาฬ">บึงกาฬ</option><option value="บุรีรัมย์">บุรีรัมย์</option><option value="ปทุมธานี">ปทุมธานี</option><option value="ประจวบคีรีขันธ์">ประจวบคีรีขันธ์</option><option value="ปราจีนบุรี">ปราจีนบุรี</option><option value="ปัตตานี">ปัตตานี</option><option value="พระนครศรีอยุธยา">พระนครศรีอยุธยา</option><option value="พะเยา">พะเยา</option><option value="พังงา">พังงา</option><option value="พัทลุง">พัทลุง</option><option value="พิจิตร">พิจิตร</option><option value="พิษณุโลก">พิษณุโลก</option><option value="เพชรบุรี">เพชรบุรี</option><option value="เพชรบูรณ์">เพชรบูรณ์</option><option value="แพร่">แพร่</option><option value="ภูเก็ต">ภูเก็ต</option><option value="มหาสารคาม">มหาสารคาม</option><option value="มุกดาหาร">มุกดาหาร</option><option value="แม่ฮ่องสอน">แม่ฮ่องสอน</option><option value="ยโสธร">ยโสธร</option><option value="ยะลา">ยะลา</option><option value="ร้อยเอ็ด">ร้อยเอ็ด</option><option value="ระนอง">ระนอง</option><option value="ระยอง">ระยอง</option><option value="ราชบุรี">ราชบุรี</option><option value="ลพบุรี">ลพบุรี</option><option value="ลำปาง">ลำปาง</option><option value="ลำพูน">ลำพูน</option><option value="เลย">เลย</option><option value="ศรีสะเกษ">ศรีสะเกษ</option><option value="สกลนคร">สกลนคร</option><option value="สงขลา">สงขลา</option><option value="สตูล">สตูล</option><option value="สมุทรปราการ">สมุทรปราการ</option><option value="สมุทรสงคราม">สมุทรสงคราม</option><option value="สมุทรสาคร">สมุทรสาคร</option><option value="สระแก้ว">สระแก้ว</option><option value="สระบุรี">สระบุรี</option><option value="สิงห์บุรี">สิงห์บุรี</option><option value="สุโขทัย">สุโขทัย</option><option value="สุพรรณบุรี">สุพรรณบุรี</option><option value="สุราษฎร์ธานี">สุราษฎร์ธานี</option><option value="สุรินทร์">สุรินทร์</option><option value="หนองคาย">หนองคาย</option><option value="หนองบัวลำภู">หนองบัวลำภู</option><option value="อ่างทอง">อ่างทอง</option><option value="อำนาจเจริญ">อำนาจเจริญ</option><option value="อุดรธานี">อุดรธานี</option><option value="อุตรดิตถ์">อุตรดิตถ์</option><option value="อุทัยธานี">อุทัยธานี</option><option value="อุบลราชธานี">อุบลราชธานี</option></select></div>
+        <button id="submit-btn" class="submit" type="button">ค้นหาดาวใจของฉัน ✦</button>
+      </form>
+      <a id="auto-nav" href="../star-detail/StarDetail.html?id=1" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" aria-hidden="true" tabindex="-1"></a>
+    </section>
+
+    <section id="birth-detail-view" class="detail-view hidden" aria-labelledby="detail-title">
+      <img class="detail-bg" src="https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/%E0%B8%89%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%88.jpeg" alt aria-hidden="true">
+      <div class="detail-nebula" aria-hidden="true"></div>
+      <div class="detail-border" aria-hidden="true"></div>
+
+      <header class="detail-header">
+        <button id="back-to-form" type="button" class="detail-icon-btn" aria-label="กลับไปแก้ข้อมูลวันเกิด">←</button>
+        <div class="detail-title-wrap">
+          <span class="detail-eyebrow">✦ Smile Cat Destiny ✦</span>
+          <h2 id="detail-title" class="detail-heading">ดาวใจแบบที่ 01</h2>
+          <p id="detail-calc-sub" class="detail-calc-sub"></p>
+        </div>
+        <span id="card-badge" class="detail-badge">01</span>
+      </header>
+
+      <div class="detail-divider" aria-hidden="true">
+        <span class="detail-divider-line-l"></span>
+        <span style="color:#ffdea0;font-size:11px;line-height:1">✦</span>
+        <span class="detail-divider-line-r"></span>
+      </div>
+
+      <div class="detail-tabs-wrap">
+        <p class="detail-tabs-hint">✦ แตะเลือกอ่านรายละเอียดทั้ง 4 ส่วน ✦</p>
+        <nav class="detail-tabs" aria-label="หน้ารายละเอียดดาวใจ" role="tablist">
+          <button type="button" role="tab" data-tab="front" aria-selected="true" class="detail-tab is-active">1. หน้าการ์ด</button>
+          <button type="button" role="tab" data-tab="what" aria-selected="false" class="detail-tab">2. ถืออะไร</button>
+          <button type="button" role="tab" data-tab="how" aria-selected="false" class="detail-tab">3. วิธีถือ</button>
+          <button type="button" role="tab" data-tab="active" aria-selected="false" class="detail-tab">4. เมื่อดาวใจทำงาน</button>
+        </nav>
+      </div>
+
+      <div id="panel-front" role="tabpanel" class="detail-panel">
+        <div class="detail-frame-outer">
+          <div class="detail-frame-inner">
+            <img id="card-artwork" alt="หน้าการ์ดดาวใจ">
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-what" role="tabpanel" class="detail-panel hidden">
+        <div class="detail-frame-outer">
+          <div class="detail-frame-inner">
+            <img id="what-artwork" alt="ถืออะไร">
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-how" role="tabpanel" class="detail-panel hidden">
+        <div class="detail-frame-outer">
+          <div class="detail-frame-inner">
+            <img id="how-artwork" alt="วิธีถือ">
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-active" role="tabpanel" class="detail-panel hidden">
+        <div class="detail-frame-outer">
+          <div class="detail-frame-inner">
+            <img id="active-artwork" alt="เมื่อดาวใจทำงาน">
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-compat-wrap">
+        <a href="../compatible-stars/CompatibleStars.html" class="detail-compat-cta">
+          <span>✦ แอบส่องดาวใจที่เข้ากับฉัน ✦</span>
+        </a>
+        <p class="detail-compat-note">ไปดู Top 3 ที่เข้ากัน · Top 3 ที่แพ้ทาง และอันดับคนในใจต่อได้เลย</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="result-dialog" aria-labelledby="result-title">
+    <div class="result-sheet">
+      <button class="result-close" type="button" id="result-close" aria-label="ปิดหน้าต่างผลลัพธ์">×</button>
+      <p class="result-eyebrow">สมุดดาวใจ 84 แบบ ✦</p>
+      <h2 class="result-title" id="result-title">ดาวใจแบบที่ 01</h2>
+      <p class="result-meta" id="result-meta"></p>
+      <a class="result-cta" id="result-cta" href="../star-detail/StarDetail.html?id=1">เปิดอ่านเรื่องราว ✦</a>
+      <details class="calc-details" id="calc-details">
+        <summary>ดูรายละเอียดขั้นคำนวณ (เทียบแอปพลโชติ B)</summary>
+        <div class="calc-body" id="calc-body"></div>
+      </details>
+    </div>
+  </dialog>
+
+  <script>
+    // มาตรฐาน: สุริยยาตร์ 12 ราศีแบบไทย (thai-astrology@0.4.0), เวลามาตรฐานไทย ICT (UTC+7)
+    const ZODIAC_NAMES = ['เมษ', 'พฤษภ', 'มิถุน', 'กรกฎ', 'สิงห์', 'กันย์', 'ตุลย์', 'พิจิก', 'ธนู', 'มังกร', 'กุมภ์', 'มีน'];
+    // กุมภ์ = 8 (ราหู), พิจิก = 3 (อังคาร)
+    const RULER = [3, 6, 4, 2, 1, 4, 6, 3, 5, 7, 8, 5];
+    const PLANET_NAMES = { 1: 'อาทิตย์', 2: 'จันทร์', 3: 'อังคาร', 4: 'พุธ', 5: 'พฤหัสบดี', 6: 'ศุกร์', 7: 'เสาร์', 8: 'ราหู' };
+
+    let thaiAstrologyPromise = null;
+    async function loadThaiAstrology() {
+      if (window.ThaiAstrology && typeof window.ThaiAstrology.calculateThaiHoroscope === 'function') {
+        return window.ThaiAstrology;
+      }
+      if (!thaiAstrologyPromise) {
+        thaiAstrologyPromise = (async () => {
+          const urls = [
+            'https://cdn.jsdelivr.net/npm/thai-astrology@0.4.0/+esm',
+            'https://esm.sh/thai-astrology@0.4.0'
+          ];
+          let lastErr = null;
+          for (const url of urls) {
+            try {
+              const mod = await import(url);
+              if (mod && typeof mod.calculateThaiHoroscope === 'function') {
+                return mod;
+              }
+            } catch (err) {
+              lastErr = err;
+            }
+          }
+          thaiAstrologyPromise = null;
+          throw lastErr || new Error('ไม่สามารถโหลดระบบผูกดวงสุริยยาตร์ได้');
+        })();
+      }
+      return thaiAstrologyPromise;
+    }
+
+    // =========================================================================
+    // ส่วน (ก): ผูกดวงและคืนตำแหน่งดาว / ลัคนา ด้วย thai-astrology@0.4.0
+    // ผลดาวจากโหมดอาทิตย์ขึ้นอัตโนมัติ (auto) และผลลัคนาจากโหมดค่าแก้จังหวัดเฉพาะลัคนา (traditional)
+    // =========================================================================
+    async function castSiderealChart(beYear, month, day, hourLocal, minuteLocal, province) {
+      const { calculateThaiHoroscope } = await loadThaiAstrology();
+      const baseInput = {
+        date: { era: 'BE', year: beYear, month, day },
+        time: { hour: hourLocal, minute: minuteLocal },
+        location: { province }
+      };
+      const autoChart = calculateThaiHoroscope({ ...baseInput, referenceMode: 'auto' });
+      const tradChart = calculateThaiHoroscope({ ...baseInput, referenceMode: 'traditional' });
+
+      const ascPoint = tradChart?.points?.ascendant;
+      const p = autoChart?.points;
+      if (!ascPoint || !p?.sun || !p?.moon || !p?.mars || !p?.mercury || !p?.jupiter || !p?.venus || !p?.saturn || !p?.rahu) {
+        throw new Error('ข้อมูลตำแหน่งดาวหรือลัคนาไม่ครบถ้วน');
+      }
+
+      const toDeg = (pt) => {
+        if (typeof pt.longitudeDegrees === 'number' && Number.isFinite(pt.longitudeDegrees)) {
+          return pt.longitudeDegrees;
+        }
+        return (pt.sign * 30) + (pt.degrees || 0) + ((pt.minutes || 0) / 60);
+      };
+
+      return {
+        ephemerisSystem: 'thai-astrology@0.4.0',
+        ascIndex: ascPoint.sign,
+        ascSiderealDeg: toDeg(ascPoint),
+        ascPoint,
+        planetSign: {
+          1: p.sun.sign,
+          2: p.moon.sign,
+          3: p.mars.sign,
+          4: p.mercury.sign,
+          5: p.jupiter.sign,
+          6: p.venus.sign,
+          7: p.saturn.sign,
+          8: p.rahu.sign
+        },
+        planetSiderealDeg: {
+          1: toDeg(p.sun),
+          2: toDeg(p.moon),
+          3: toDeg(p.mars),
+          4: toDeg(p.mercury),
+          5: toDeg(p.jupiter),
+          6: toDeg(p.venus),
+          7: toDeg(p.saturn),
+          8: toDeg(p.rahu)
+        },
+        autoChart,
+        tradChart
+      };
+    }
+
+    // =========================================================================
+    // ส่วน (ข): คำนวณเลขแบบจากตำแหน่งลัคนาและดาว (2 ช่วงเท่านั้น)
+    // =========================================================================
+    function calculateHeartStar({ ascIndex, planetSign }) {
+      const isValidSign = (v) => Number.isInteger(v) && v >= 0 && v <= 11;
+      if (!isValidSign(ascIndex) || !planetSign) {
+        return { ok: false, error: 'ข้อมูลลัคนาไม่ครบ จึงไม่สามารถคำนวณดาวใจได้' };
+      }
+      const firstPlanet = RULER[ascIndex];
+      const firstSign = planetSign[firstPlanet];
+      if (!isValidSign(firstSign)) {
+        return { ok: false, error: 'ตำแหน่งดาวเจ้าเรือนลัคนาไม่ครบ จึงไม่สามารถคำนวณดาวใจได้' };
+      }
+      const count1 = ((firstSign - ascIndex + 12) % 12) + 1;
+      const secondPlanet = RULER[firstSign];
+      const secondSign = planetSign[secondPlanet];
+      if (!isValidSign(secondSign)) {
+        return { ok: false, error: 'ตำแหน่งดาวเจ้าเรือนช่วงที่ 2 ไม่ครบ จึงไม่สามารถคำนวณดาวใจได้' };
+      }
+      const count2 = ((secondSign - firstSign + 12) % 12) + 1;
+      const remainder = (count1 * count2) % 7;
+      const heartPlanet = remainder === 0 ? 7 : remainder;
+      const typeNumber = ascIndex * 7 + heartPlanet;
+      return {
+        ok: true,
+        ascIndex,
+        ascName: ZODIAC_NAMES[ascIndex],
+        firstPlanet,
+        firstSign,
+        count1,
+        secondPlanet,
+        secondSign,
+        count2,
+        remainder,
+        heartPlanet,
+        heartPlanetName: PLANET_NAMES[heartPlanet],
+        typeNumber
+      };
+    }
+
+    // =========================================================================
+    // โครงคะแนนความชอบและแพ้ทาง (เตรียมไว้ปรับน้ำหนักภายหลัง — ยังไม่แสดงผลจริง)
+    // =========================================================================
+    const COMPATIBILITY_WEIGHTS = {
+      confirmed: false,
+      ascHarmony: 0,
+      heartStarResonance: 0,
+      moonSynastry: 0,
+      venusMarsChemistry: 0,
+      clashPenalty: 0
+    };
+
+    function evaluateHeartCompatibility(myChart, partnerChart, weights = COMPATIBILITY_WEIGHTS) {
+      return {
+        readyToDisplay: Boolean(weights && weights.confirmed),
+        status: weights && weights.confirmed ? 'confirmed' : 'pending_rules',
+        weightsUsed: { ...weights },
+        compatibilityScore: null,
+        clashScore: null,
+        rank: null,
+        percent: null
+      };
+    }
+
+    window.calculateHeartStar = calculateHeartStar;
+    window.castSiderealChart = castSiderealChart;
+    window.COMPATIBILITY_WEIGHTS = COMPATIBILITY_WEIGHTS;
+    window.evaluateHeartCompatibility = evaluateHeartCompatibility;
+
+    const form = document.getElementById('birth-form');
+    const message = document.getElementById('message');
+    const autoNav = document.getElementById('auto-nav');
+    const resultDialog = document.getElementById('result-dialog');
+    const resultTitle = document.getElementById('result-title');
+    const resultMeta = document.getElementById('result-meta');
+    const resultCta = document.getElementById('result-cta');
+    const calcDetails = document.getElementById('calc-details');
+    const calcBody = document.getElementById('calc-body');
+
+    document.getElementById('result-close').addEventListener('click', () => resultDialog.close());
+    resultDialog.addEventListener('click', (event) => {
+      if (event.target === resultDialog) resultDialog.close();
+    });
+
+    const toAsciiDigits = (s) => String(s || '').replace(/[๐-๙]/g, (d) => '๐๑๒๓๔๕๖๗๘๙'.indexOf(d));
+
+    function parseBirthTime(rawTime) {
+      const cleaned = toAsciiDigits(rawTime).trim().replace(/น\.?$/u, '').trim();
+      if (!cleaned) return null;
+      let hour, minute;
+      const sepMatch = cleaned.match(/^(\d{1,2})[:.\s-]+(\d{1,2})$/);
+      if (sepMatch) {
+        hour = Number(sepMatch[1]);
+        minute = Number(sepMatch[2]);
+      } else if (/^\d{3,4}$/.test(cleaned)) {
+        const padded = cleaned.padStart(4, '0');
+        hour = Number(padded.slice(0, 2));
+        minute = Number(padded.slice(2, 4));
+      } else {
+        return null;
+      }
+      if (!Number.isInteger(hour) || !Number.isInteger(minute) || hour < 0 || hour > 23 || minute < 0 || minute > 59) {
+        return null;
+      }
+      return { hour, minute, formatted: `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}` };
+    }
+
+    const formatDegInSign = (deg) => {
+      const inSign = deg % 30;
+      const d = Math.floor(inSign);
+      const m = Math.floor((inSign - d) * 60);
+      return `${d}°${String(m).padStart(2, '0')}'`;
+    };
+
+    const submitBtn = document.getElementById('submit-btn');
+    const dayInput = document.getElementById('day');
+    const monthInput = document.getElementById('month');
+    const yearInput = document.getElementById('year');
+    const hourInput = document.getElementById('hour');
+    const minuteInput = document.getElementById('minute');
+    const provinceInput = document.getElementById('province');
+
+    let isCalculating = false;
+    async function handleCalculate() {
+      if (isCalculating) return;
+      message.textContent = '';
+      const day = Number(dayInput.value);
+      const month = Number(monthInput.value);
+      const rawYear = Number(toAsciiDigits(yearInput.value).replace(/[^\d]/g, ''));
+      const rawHour = hourInput.value;
+      const rawMinute = minuteInput.value;
+      const province = provinceInput.value.trim();
+      if (!day) {
+        message.textContent = 'เลือกวันที่เกิดก่อนนะ ✦';
+        dayInput.focus();
+        return;
+      }
+      if (!month) {
+        message.textContent = 'เลือกเดือนเกิดก่อนนะ ✦';
+        monthInput.focus();
+        return;
+      }
+      if (!rawYear) {
+        message.textContent = 'กรอกปีเกิด พ.ศ. เช่น 2537 ✦';
+        yearInput.focus();
+        return;
+      }
+      if (!rawHour) {
+        message.textContent = 'เลือกชั่วโมงเกิดก่อนนะ ✦';
+        hourInput.focus();
+        return;
+      }
+      if (!rawMinute) {
+        message.textContent = 'เลือกนาทีเกิดก่อนนะ ✦';
+        minuteInput.focus();
+        return;
+      }
+      if (!province) {
+        message.textContent = 'เลือกจังหวัดที่เกิดก่อนนะ ✦';
+        provinceInput.focus();
+        return;
+      }
+      const rawTime = `${rawHour}:${rawMinute}`;
+      const beYear = rawYear;
+      const yearCE = beYear - 543;
+      const date = new Date(yearCE, month - 1, day);
+      const isValidRange = yearCE >= 1920 && yearCE <= 2100 && !(yearCE === 1920 && month < 4);
+      if (!isValidRange || date.getFullYear() !== yearCE || date.getMonth() !== month - 1 || date.getDate() !== day) {
+        message.textContent = 'กรุณากรอกปี พ.ศ. ที่ถูกต้อง (1 เม.ย. 2463 – พ.ศ. 2643)';
+        yearInput.focus();
+        return;
+      }
+      const parsedTime = parseBirthTime(rawTime);
+      if (!parsedTime) {
+        message.textContent = 'เวลาเกิดไม่ถูกต้อง ลองเลือกชั่วโมงและนาทีอีกครั้ง';
+        hourInput.focus();
+        return;
+      }
+      const { hour, minute, formatted: time } = parsedTime;
+
+      isCalculating = true;
+      submitBtn.disabled = true;
+      message.textContent = 'กำลังผูกดวงสุริยยาตร์... ✦';
+
+      try {
+        const chart = await castSiderealChart(beYear, month, day, hour, minute, province);
+        const result = calculateHeartStar(chart);
+        if (!result.ok || !Number.isInteger(result.typeNumber) || result.typeNumber < 1 || result.typeNumber > 84 || !STAR_IMAGES[result.typeNumber - 1]) {
+          message.textContent = result.error || 'ไม่พบแบบดาวใจที่คำนวณได้ ลองตรวจสอบข้อมูลอีกครั้ง';
+          return;
+        }
+        message.textContent = '';
+
+        try {
+          localStorage.setItem('smilecat_selected_star_id', String(result.typeNumber));
+          localStorage.setItem('smilecat_selected_star_ts', `${result.typeNumber}:${Date.now()}`);
+          localStorage.setItem('smilecat_last_calc', JSON.stringify({
+            typeNumber: result.typeNumber,
+            ascName: result.ascName,
+            heartPlanetName: result.heartPlanetName,
+            day, month, beYear, time, province
+          }));
+        } catch (_) {}
+
+        if (typeof BroadcastChannel !== 'undefined') {
+          try {
+            new BroadcastChannel('smilecat_star_sync').postMessage({ id: result.typeNumber });
+          } catch (_) {}
+        }
+
+        openCalculatedStarDetail(result, chart);
+      } catch (err) {
+        message.textContent = (err && err.message) ? `ผูกดวงไม่สำเร็จ: ${err.message}` : 'ไม่สามารถคำนวณดวงได้ในขณะนี้ ลองใหม่อีกครั้ง';
+      } finally {
+        isCalculating = false;
+        submitBtn.disabled = false;
+      }
+    }
+
+    submitBtn.addEventListener('click', handleCalculate);
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      handleCalculate();
+    });
+
+    const STAR_IMAGES = Array.from({ length: 84 }, (_, idx) => {
+      const id = idx + 1;
+      const fileNum = 88 - id;
+      const folder = id <= 36 ? '1-36' : (id <= 60 ? '37-60' : '61-84');
+      return `https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/${folder}/${encodeURIComponent(`LINE_ALBUM_84 ดาว_261212_${fileNum}.jpg`)}`;
+    });
+
+    const GH_BASE = 'https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main';
+    const ZODIAC_FOLDERS = [
+      'ราศีเมษ', 'ราศีพฤษ', 'ราศีมิถุน', 'ราศีกรก',
+      'ราศีสิง', 'ราศีกันย์', 'ราศีตุลย์', 'ราศีพิจิก',
+      'ราศีธนู', 'ราศีมังกร', 'ราศีกุมภ์', 'ราศีมีน'
+    ];
+    const HOUSES = ['ตนุ', 'กดุมภะ', 'สหัชชะ', 'พันธุ', 'ปุตตะ', 'อริ', 'ปัตนิ', 'มรณะ', 'ศุภะ', 'กัมมะ', 'ลาภะ', 'วินาศ'];
+    const PLANET_SIGNS = [[4], [3], [0, 7], [2, 5], [8, 11], [1, 6], [9]];
+    const ITEM_FILE_MAP = {
+      'ปุตตะ+มรณะ': 1, 'กดุมภะ+ปัตนิ': 2, 'กดุมภะ+ปุตตะ': 3, 'ศุภะ+วินาศ': 4, 'พันธุ+ลาภะ': 5, 'พันธุ+ศุภะ': 6,
+      'มรณะ+ลาภะ': 7, 'ปุตตะ+กัมมะ': 8, 'ปุตตะ+วินาศ': 9, 'ปัตนิ+กัมมะ': 10, 'พันธุ+ปัตนิ': 11, 'กดุมภะ+ศุภะ': 12,
+      'สหัชชะ+วินาศ': 13, 'สหัชชะ+อริ': 14, 'สหัชชะ+กัมมะ': 15, 'ตนุ+อริ': 16, 'อริ+ลาภะ': 17, 'สหัชชะ+มรณะ': 18,
+      'ปัตนิ+วินาศ': 19, 'อริ+ศุภะ': 20, 'ตนุ+พันธุ': 21, 'ตนุ+กัมมะ': 22, 'กดุมภะ+ลาภะ': 23, 'ตนุ+มรณะ': 24,
+      'วินาศ': 25, 'ลาภะ': 26, 'กัมมะ': 27, 'ศุภะ': 28, 'มรณะ': 29, 'ปัตนิ': 30,
+      'อริ': 31, 'ปุตตะ': 32, 'พันธุ': 33, 'สหัชชะ': 34, 'กดุมภะ': 35, 'ตนุ': 36
+    };
+
+    function getDetailImages(id) {
+      const zodiacIdx = Math.floor((id - 1) / 7);
+      const planetIdx = (id - 1) % 7;
+      const holdNum = planetIdx + 1;
+      const activeNum = 7 - planetIdx;
+      const houseKey = PLANET_SIGNS[planetIdx]
+        .map((sign) => (sign - zodiacIdx + 12) % 12)
+        .sort((a, b) => a - b)
+        .map((idx) => HOUSES[idx])
+        .join('+');
+      const itemNum = ITEM_FILE_MAP[houseKey] || 36;
+      const zodiacFolder = ZODIAC_FOLDERS[zodiacIdx];
+      return {
+        how: `${GH_BASE}/${encodeURIComponent('วิธีถือ')}/${encodeURIComponent(`LINE_ALBUM_วิธีถือ_261211_${holdNum}.jpg`)}`,
+        what: `${GH_BASE}/${encodeURIComponent('สิ่งที่ถือ')}/${encodeURIComponent(`LINE_ALBUM_สิ่งที่ถือ_261211_${itemNum}.jpg`)}`,
+        active: `${GH_BASE}/${encodeURIComponent(zodiacFolder)}/${encodeURIComponent(`LINE_ALBUM_เมื่อดาวใจทำงาน_261211_${activeNum}.jpg`)}`
+      };
+    }
+
+    const ledgerViewEl = document.getElementById('birth-ledger-view');
+    const detailViewEl = document.getElementById('birth-detail-view');
+    const backToFormBtn = document.getElementById('back-to-form');
+    const detailTitleEl = document.getElementById('detail-title');
+    const detailCalcSubEl = document.getElementById('detail-calc-sub');
+    const cardBadgeEl = document.getElementById('card-badge');
+    const cardArtworkEl = document.getElementById('card-artwork');
+    const whatArtworkEl = document.getElementById('what-artwork');
+    const howArtworkEl = document.getElementById('how-artwork');
+    const activeArtworkEl = document.getElementById('active-artwork');
+    const detailTabs = document.querySelectorAll('.detail-tab');
+    const detailPanels = {
+      front: document.getElementById('panel-front'),
+      what: document.getElementById('panel-what'),
+      how: document.getElementById('panel-how'),
+      active: document.getElementById('panel-active'),
+    };
+    let activeDetailId = 1;
+
+    function setDetailArtwork(imgEl, src, altText) {
+      const frame = imgEl.parentElement;
+      let notice = frame.querySelector('.detail-missing');
+      if (!src) {
+        imgEl.classList.add('hidden');
+        imgEl.removeAttribute('src');
+        if (!notice) {
+          notice = document.createElement('div');
+          notice.className = 'detail-missing';
+          frame.appendChild(notice);
+        }
+        notice.textContent = 'ข้อมูลภาพของแบบนี้อาจยังไม่ครบในระบบ';
+        notice.classList.remove('hidden');
+        return;
+      }
+      if (notice) notice.classList.add('hidden');
+      imgEl.classList.remove('hidden');
+      imgEl.onerror = () => {
+        imgEl.classList.add('hidden');
+        let errNote = frame.querySelector('.detail-missing');
+        if (!errNote) {
+          errNote = document.createElement('div');
+          errNote.className = 'detail-missing';
+          frame.appendChild(errNote);
+        }
+        errNote.textContent = 'ข้อมูลภาพของส่วนนี้ยังไม่ครบ';
+        errNote.classList.remove('hidden');
+      };
+      imgEl.src = src;
+      imgEl.alt = altText;
+    }
+
+    function activateDetailTab(key) {
+      detailTabs.forEach((btn) => {
+        const isActive = btn.dataset.tab === key;
+        btn.setAttribute('aria-selected', String(isActive));
+        btn.classList.toggle('is-active', isActive);
+      });
+      Object.entries(detailPanels).forEach(([panelKey, panelEl]) => {
+        panelEl.classList.toggle('hidden', panelKey !== key);
+      });
+    }
+
+    function renderDetailCard(id, subtitleText) {
+      activeDetailId = id;
+      const code = String(id).padStart(2, '0');
+      const detailImages = getDetailImages(id);
+      const zodiacIdx = Math.floor((id - 1) / 7);
+      const planetNum = ((id - 1) % 7) + 1;
+      detailTitleEl.textContent = `ดาวใจแบบที่ ${code}`;
+      detailCalcSubEl.textContent = subtitleText || `ลัคนาราศี${ZODIAC_NAMES[zodiacIdx]} · ดาวใจ${PLANET_NAMES[planetNum]}`;
+      cardBadgeEl.textContent = code;
+      setDetailArtwork(cardArtworkEl, STAR_IMAGES[id - 1], `ดาวใจแบบที่ ${code}`);
+      setDetailArtwork(whatArtworkEl, detailImages.what, `ถืออะไร ดาวใจแบบที่ ${code}`);
+      setDetailArtwork(howArtworkEl, detailImages.how, `วิธีถือ ดาวใจแบบที่ ${code}`);
+      setDetailArtwork(activeArtworkEl, detailImages.active, `เมื่อดาวใจทำงาน ดาวใจแบบที่ ${code}`);
+    }
+
+    // =========================================================================
+    // ส่วน (ค): เปิดหน้าตามเลขแบบที่คำนวณได้ (ไม่ใช้เลขคงที่หรือสุ่ม)
+    // =========================================================================
+    function buildDetailHref(typeNumber) {
+      const path = window.location.pathname || '';
+      const host = window.location.hostname || '';
+      const isFlatRoot = !(path.includes('/screens/') || path === 'srcdoc' || host === '127.0.0.1' || host === 'localhost');
+      const base = isFlatRoot ? 'StarDetail.html' : '../star-detail/StarDetail.html';
+      return `${base}?id=${encodeURIComponent(String(typeNumber))}`;
+    }
+
+    function openCalculatedStarDetail(result, chart) {
+      const code = String(result.typeNumber).padStart(2, '0');
+      const detailHref = buildDetailHref(result.typeNumber);
+      if (autoNav) autoNav.setAttribute('href', detailHref);
+      if (resultCta) resultCta.setAttribute('href', detailHref);
+      if (resultTitle) resultTitle.textContent = `ดาวใจแบบที่ ${code}`;
+      if (resultMeta) resultMeta.textContent = `ลัคนาราศี${result.ascName} · ดาวใจ${result.heartPlanetName}`;
+      if (calcBody && chart) {
+        const ascDeg = formatDegInSign(chart.ascSiderealDeg);
+        const s1Name = ZODIAC_NAMES[result.firstSign];
+        const s2Name = ZODIAC_NAMES[result.secondSign];
+        const p1Deg = formatDegInSign(chart.planetSiderealDeg[result.firstPlanet]);
+        const p2Deg = formatDegInSign(chart.planetSiderealDeg[result.secondPlanet]);
+        calcBody.innerHTML = `
+          <p><strong>ระบบผูกดวง:</strong> thai-astrology@0.4.0 (สุริยยาตร์ · ดาวอาทิตย์ขึ้นอัตโนมัติ + ลัคนาค่าแก้จังหวัด)</p>
+          <p><strong>ลัคนา:</strong> ราศี${result.ascName} ${ascDeg} (ดัชนี ${result.ascIndex}) → เจ้าเรือน ${PLANET_NAMES[result.firstPlanet]} สถิตราศี${s1Name} ${p1Deg} (N1 = ${result.count1})</p>
+          <p><strong>ช่วงที่ 2:</strong> เจ้าเรือน${s1Name} คือ ${PLANET_NAMES[result.secondPlanet]} สถิตราศี${s2Name} ${p2Deg} (N2 = ${result.count2})</p>
+          <p><strong>ผลคูณ:</strong> ${result.count1} × ${result.count2} = ${result.count1 * result.count2} ÷ 7 เศษ ${result.remainder} → ดาวใจ ${result.heartPlanet} (${result.heartPlanetName}) · <strong>แบบที่ ${result.typeNumber}</strong></p>
+        `;
+      }
+      renderDetailCard(result.typeNumber, `ลัคนาราศี${result.ascName} · ดาวใจ${result.heartPlanetName}`);
+      activateDetailTab('front');
+      ledgerViewEl.classList.add('hidden');
+      detailViewEl.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    backToFormBtn.addEventListener('click', () => {
+      detailViewEl.classList.add('hidden');
+      ledgerViewEl.classList.remove('hidden');
+    });
+
+    detailTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activateDetailTab(tab.dataset.tab);
+      });
+    });
+
+    (function initFlatRootPaths() {
+      const path = window.location.pathname || '';
+      const host = window.location.hostname || '';
+      if (path.includes('/screens/') || path === 'srcdoc' || host === '127.0.0.1' || host === 'localhost') return;
+      const routeMap = {
+        '../home/Home.html': 'index.html',
+        '../birth-ledger/BirthLedger.html': 'BirthLedger.html',
+        '../star-archive/StarArchive.html': 'StarArchive.html',
+        '../star-detail/StarDetail.html': 'StarDetail.html',
+        '../compatible-stars/CompatibleStars.html': 'CompatibleStars.html',
+        '../contact-reading/ContactReading.html': 'ContactReading.html'
+      };
+      document.querySelectorAll('a[href]').forEach((a) => {
+        const raw = a.getAttribute('href') || '';
+        const [base, query] = raw.split('?');
+        if (routeMap[base]) {
+          a.setAttribute('href', query ? `${routeMap[base]}?${query}` : routeMap[base]);
+        }
+      });
+      document.querySelectorAll('img[src^="../../"]').forEach((img) => {
+        img.setAttribute('src', img.getAttribute('src').replace(/^\.\.\/\.\.\//, ''));
+      });
+      for (let i = 0; i < STAR_IMAGES.length; i++) {
+        STAR_IMAGES[i] = STAR_IMAGES[i].replace(/^\.\.\/\.\.\//, '');
+      }
+    })();
+  </script>
+</body></html>
