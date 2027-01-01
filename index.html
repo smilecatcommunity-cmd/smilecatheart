@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080B27">
+  <meta name="description" content="ห้องเล่นกับมิดไนท์ · เลือกกิจกรรมสำรวจใจกับ Smile Cat Destiny">
+  <title>ห้องเล่นกับมิดไนท์ · Smile Cat Destiny</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&amp;family=Noto+Serif+Thai:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFDEA0',
+        'on-primary': '#3E1C15',
+        'primary-container': '#3B2B14',
+        'on-primary-container': '#FFDEA0',
+        'secondary': '#D6C4A8',
+        'on-secondary': '#261900',
+        'secondary-container': '#241A39',
+        'on-secondary-container': '#FFF2D3',
+        'tertiary': '#A2CDE3',
+        'on-tertiary': '#001F2A',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#080B27',
+        'on-background': '#FFF5D6',
+        'surface': '#0B1033',
+        'on-surface': '#FFF5D6',
+        'surface-container-lowest': '#050A2D',
+        'surface-container-low': '#101631',
+        'surface-container': '#181C3F',
+        'surface-container-high': '#211536',
+        'surface-container-highest': '#2D3256',
+        'surface-variant': '#241A39',
+        'on-surface-variant': '#E5C99E',
+        'outline': '#A88754',
+        'outline-variant': '#4D463A',
+        'accent': '#FFD273',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Noto Serif Thai"', 'sans-serif'],
+        'title': ['"Noto Serif Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'cta-press': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'cta-press': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'cta-press': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      .playroom-card { transition: none !important; }
+    }
+    .playroom-card {
+      background: linear-gradient(135deg, #161C47 0%, #11163A 62%, #19204F 100%);
+      border: 1.5px solid rgba(231, 189, 114, 0.78);
+      box-shadow: 0 10px 28px rgba(5, 10, 45, 0.65), inset 0 1px 0 rgba(255, 242, 191, 0.14);
+    }
+    .playroom-cta {
+      background: linear-gradient(180deg, #FFEBBA 0%, #F0C26C 56%, #D79C44 100%);
+      border: 1px solid rgba(255, 244, 210, 0.85);
+      color: #3E1C15;
+      box-shadow: 0 4px 16px rgba(255, 210, 115, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+    .playroom-cta:hover { filter: brightness(1.06); }
+    .playroom-cta:active { transform: scale(0.98); }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <main class="min-h-[884px] w-full flex justify-center bg-[radial-gradient(ellipse_at_50%_0%,#22285C_0%,#0B1033_48%,#080B27_100%)]" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <div class="relative isolate w-full max-w-[480px] md:max-w-[920px] min-h-[884px] flex flex-col justify-between px-4 sm:px-6 py-4 sm:py-6 gap-5" data-stitch-vh="min-h-[884px]===min-h-screen">
+      <!-- Subtle Night Sky Glow -->
+      <div class="pointer-events-none absolute inset-x-0 top-0 h-56 bg-[radial-gradient(ellipse_at_25%_20%,rgba(255,214,130,0.16),transparent_60%)]" aria-hidden="true"></div>
+
+      <div class="relative z-10 flex flex-col gap-5">
+        <!-- Header: Midnight on Crescent Moon + Title -->
+        <header class="relative rounded-2xl border border-[#E7BD72]/35 bg-[#10153A]/85 overflow-hidden px-3.5 py-3.5 sm:px-5 sm:py-4 flex items-center gap-3 sm:gap-5 shadow-lg shadow-surface-container-lowest/70">
+          <!-- Cropped Midnight on Crescent Moon from reference -->
+          <div class="relative shrink-0 w-[116px] h-[112px] sm:w-[144px] sm:h-[138px] rounded-xl overflow-hidden bg-[#12173F]" aria-hidden="true">
+            <img src="https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/%E0%B8%89%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%20smile%20cat/file_000000004b30921188fcaa76c53c0a5b.png" alt loading="eager" class="absolute max-w-none select-none pointer-events-none" style="width: 224.05%; height: 407.80%; left: -2.38%; top: -2.44%;">
+            <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#10153A]/80"></div>
+            <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#10153A]/75 via-transparent to-transparent"></div>
+          </div>
+
+          <div class="flex-1 min-w-0 flex flex-col gap-1">
+            <span class="inline-flex items-center gap-1 self-start px-2.5 py-0.5 rounded-full bg-[#080B27]/80 border border-[#E7BD72]/45 font-label text-[11px] font-semibold text-[#E7BD72]">
+              <span aria-hidden="true">✦</span>
+              <span>SMILE CAT DESTINY</span>
+            </span>
+            <h1 class="font-headline text-[24px] sm:text-[30px] leading-tight font-bold text-[#FFF3D4] text-balance">
+              ห้องเล่นกับมิดไนท์
+            </h1>
+            <p class="font-body text-[14px] sm:text-[15px] leading-snug text-[#E5C99E] text-pretty">
+              วันนี้อยากสำรวจเรื่องไหนในใจ?
+            </p>
+          </div>
+        </header>
+
+        <!-- Activity Cards Container (extensible via ACTIVITIES array) -->
+        <section aria-label="เลือกกิจกรรมกับมิดไนท์" class="flex flex-col gap-4">
+          <div id="activities-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+      </div>
+
+      <!-- Subtle Celestial Footer -->
+      <footer class="relative z-10 pt-2 pb-1 flex flex-col items-center gap-2 text-center">
+        <div class="flex items-center gap-2 text-[#E7BD72]/70 text-[12px]" aria-hidden="true">
+          <span>· · ☾</span>
+          <span>✦</span>
+          <span>☽ · ·</span>
+        </div>
+        <p class="font-label text-label-sm text-secondary/80">
+          เตรียมพบกับกิจกรรมใหม่ๆ เร็วๆ นี้
+        </p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const REF_IMAGE_URL = 'https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main/%E0%B8%89%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%20smile%20cat/file_000000004b30921188fcaa76c53c0a5b.png';
+      const REF_W = 941;
+      const REF_H = 1672;
+
+      // Extensible registry: append Activity 3, 4 here without redesigning the page
+      const ACTIVITIES = [
+        {
+          id: 'star-destiny',
+          title: 'ส่องดาวใจ',
+          description: 'ค้นหาสิ่งที่ใจถือ และจังหวะที่เข้ากับคนแบบไหน',
+          ctaLabel: 'เริ่มส่องดาวใจ',
+          href: '../star-destiny/StarDestiny.html',
+          crop: { x: 342, y: 452, w: 568, h: 446 },
+          alt: 'มิดไนท์ส่องกล้องหากลุ่มดาวรูปหัวใจ'
+        },
+        {
+          id: 'year-release',
+          title: 'ปีนี้ ทิ้งอะไร · ปีนี้ กอดอะไรไว้ต่อ',
+          description: 'มีอะไรที่เหนื่อยพอแล้ว และอะไรที่ยังอยากกอดไว้ต่อ',
+          ctaLabel: 'เปิดโคมกับมิดไนท์',
+          href: '../year-release/YearRelease.html',
+          crop: { x: 368, y: 956, w: 544, h: 446 },
+          alt: 'มิดไนท์ปล่อยโคมดาวลอยขึ้นท้องฟ้า'
+        }
+      ];
+
+      const grid = document.getElementById('activities-grid');
+      if (grid) {
+        ACTIVITIES.forEach((act) => {
+          const card = document.createElement('article');
+          card.className = 'playroom-card relative rounded-[24px] overflow-hidden min-h-[214px] sm:min-h-[232px] flex items-stretch transition-transform duration-state-change';
+
+          // Left-side text & CTA (never overlaps right-side Midnight illustration)
+          const contentCol = document.createElement('div');
+          contentCol.className = 'relative z-10 w-[60%] sm:w-[58%] p-4 sm:p-5 flex flex-col justify-between gap-3';
+
+          const copyWrap = document.createElement('div');
+          copyWrap.className = 'flex flex-col gap-1.5';
+
+          const titleEl = document.createElement('h2');
+          titleEl.className = 'font-headline text-[21px] sm:text-[23px] leading-snug font-bold text-[#FFF3D4] text-balance';
+          titleEl.textContent = act.title;
+
+          const descEl = document.createElement('p');
+          descEl.className = 'font-body text-[13.5px] sm:text-[14px] leading-relaxed text-[#E5C99E] text-pretty';
+          descEl.textContent = act.description;
+
+          copyWrap.append(titleEl, descEl);
+
+          const ctaLink = document.createElement('a');
+          ctaLink.href = act.href;
+          ctaLink.className = 'playroom-cta inline-flex items-center justify-center self-start min-h-[44px] px-4 sm:px-5 py-2.5 rounded-full font-label text-[14px] sm:text-[15px] font-extrabold whitespace-nowrap transition-transform duration-cta-press focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFF2BF]';
+          ctaLink.textContent = act.ctaLabel;
+
+          contentCol.append(copyWrap, ctaLink);
+
+          // Right-side cropped Midnight illustration from reference art
+          const artCol = document.createElement('div');
+          artCol.className = 'relative w-[40%] sm:w-[42%] shrink-0 overflow-hidden bg-[#141942]';
+
+          const { x, y, w, h } = act.crop;
+          const img = document.createElement('img');
+          img.src = REF_IMAGE_URL;
+          img.alt = act.alt;
+          img.loading = 'eager';
+          img.className = 'absolute max-w-none select-none pointer-events-none';
+          img.style.width = `${(REF_W / w) * 100}%`;
+          img.style.height = `${(REF_H / h) * 100}%`;
+          img.style.left = `${(-x / w) * 100}%`;
+          img.style.top = `${(-y / h) * 100}%`;
+
+          const leftFade = document.createElement('div');
+          leftFade.className = 'pointer-events-none absolute inset-y-0 left-0 w-12 bg-gradient-to-r from-[#13183F] via-[#13183F]/60 to-transparent';
+          leftFade.setAttribute('aria-hidden', 'true');
+
+          artCol.append(img, leftFade);
+          card.append(contentCol, artCol);
+          grid.appendChild(card);
+        });
+      }
+
+      // Flat-root GitHub Pages path mapper
+      const path = window.location.pathname || '';
+      const host = window.location.hostname || '';
+      if (path.includes('/screens/') || path === 'srcdoc' || host === '127.0.0.1' || host === 'localhost') return;
+      const routeMap = {
+        '../home/Home.html': 'index.html',
+        '../star-destiny/StarDestiny.html': 'StarDestiny.html',
+        '../year-release/YearRelease.html': 'YearRelease.html',
+        '../about-midnight/AboutMidnight.html': 'AboutMidnight.html',
+        '../what-heart-holds/WhatHeartHolds.html': 'WhatHeartHolds.html',
+        '../how-heart-holds/HowHeartHolds.html': 'HowHeartHolds.html',
+        '../compatible-stars/CompatibleStars.html': 'CompatibleStars.html',
+        '../birth-ledger/BirthLedger.html': 'BirthLedger.html',
+        '../star-archive/StarArchive.html': 'StarArchive.html',
+        '../star-detail/StarDetail.html': 'StarDetail.html',
+        '../my-top3/MyTop3.html': 'MyTop3.html',
+        '../contact-reading/ContactReading.html': 'ContactReading.html'
+      };
+      document.querySelectorAll('a[href]').forEach((a) => {
+        const raw = a.getAttribute('href') || '';
+        const [base, query] = raw.split('?');
+        if (routeMap[base]) {
+          a.setAttribute('href', query ? `${routeMap[base]}?${query}` : routeMap[base]);
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
